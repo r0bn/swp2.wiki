@@ -1,6 +1,6 @@
 # Softwareprojekt 2
 
-[Requirements](Requirements.md)
+[Requirements](Requirements)
 
 ## Github einrichten
 * Erste Schritte: https://help.github.com/categories/bootcamp/
