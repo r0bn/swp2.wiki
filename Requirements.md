@@ -10,7 +10,7 @@
 ###UI
 ###Logik
 ###Sensoren
-Es müssen folgende Daten erfasst werden:
+Es müssen folgende Daten erfasst werden:\n
     - Position(GPS-Daten)
     - Richtung(vlt. unnötig)
     - Bilderfassung(kontinuierlich)
