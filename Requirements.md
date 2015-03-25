@@ -11,37 +11,21 @@
 ###Logik
 * Content einlesen
   * Contentformat definieren
-  * maximale Contentgröße definieren
-***
-
+  * _maximale Contentgröße definieren_
 * Metadaten auslesen
 * Metadaten anzeigen
 * Historie speichern
-  * Ablegeformat definieren
-***
-
-  * Speicherdaten definieren
-***
-
+  * _Ablegeformat definieren_
+  * _Speicherdaten definieren_
   * Lokaler Speicher oder auf einen Server speichern?
 * Video abspielen
-  * Format definieren
-***
-
-  * Codec definieren
-***
-
-  * Bildfequenz definieren
-***
-
-  * Auflösung definieren
-***
-
+  * _Format definieren_
+  * _Codec definieren_
+  * _Bildfequenz definieren_
+  * _Auflösung definieren_
 * GPS Status prüfen
 * GPS-Signal ermitteln
-  * welche Genauigkeit?
-***
-
+  * _welche Genauigkeit?_
 * Position bestimmen
   * Position als Punkt?
   * Position als Kreis?
