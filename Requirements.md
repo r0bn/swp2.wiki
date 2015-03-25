@@ -1,8 +1,6 @@
 # Requirements
 
-liste ist unvollständig:
-
-## Definition
+#### Definition
 
 * **Story**: Eine vollständig spielbare Geschichte.
 * **Package**: Ein eigenständiger spielbarer Teil einer Story.
@@ -21,6 +19,22 @@ liste ist unvollständig:
 Client entscheidet wie die Story und dazugehörigen Packages gedownloadet werden.
 
 ##### [REST API](http://de.wikipedia.org/wiki/Representational_State_Transfer) für den Server
+
+* Eine neue Story anlegen. (hochladen)
+* Eine Story aktualisieren. (überschreiben)
+* Eine Story löschen.
+
+##### Datenkonzept
+
+* Für jede Story und Package wird ein Ordner angelegt.
+
+Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
+
+* data
+  * story01
+    * metadata.json
+    * package01
+      * metadata.json
 
 ## Content Structure
 
