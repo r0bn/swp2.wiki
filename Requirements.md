@@ -7,9 +7,9 @@
 * **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
 
 ## Client (UI, Logik, Sensoren)
-#UI
-#Logik
-#Sensoren
+###UI
+###Logik
+###Sensoren
 ## Server (Downloadkonzept)
 
 ##### [REST API](http://de.wikipedia.org/wiki/Representational_State_Transfer) für den Client
