@@ -2,9 +2,25 @@
 
 liste ist unvollständig:
 
+## Definition
+
+* **Story**: Eine vollständig spielbare Geschichte.
+* **Package**: Ein eigenständiger spielbarer Teil einer Story.
+* **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
+
 ## Client (UI, Logic, ..)
 
 ## Server (Downloadkonzept)
+
+##### [REST API](http://de.wikipedia.org/wiki/Representational_State_Transfer) für den Client
+
+* Liste aller Storys und zugehörigen Packages
+* Story downloadbar
+* Packages downloadbar
+
+Client entscheidet wie die Story und dazugehörigen Packages gedownloadet werden.
+
+##### [REST API](http://de.wikipedia.org/wiki/Representational_State_Transfer) für den Server
 
 ## Content Structure
 
