@@ -6,7 +6,7 @@
 * **Package**: Ein eigenständiger spielbarer Teil einer Story.
 * **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
 
-## Client (UI, Logic, ..)
+## Client (UI, Logic, Sensoren)
 
 ## Server (Downloadkonzept)
 
