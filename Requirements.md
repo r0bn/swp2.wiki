@@ -10,6 +10,12 @@
 ###UI
 ###Logik
 ###Sensoren
+Es müssen folgende Daten erfasst werden:
+    - Position(GPS-Daten)
+    - Richtung(vlt. unnötig)
+    - Bilderfassung(kontinuierlich)
+    - Neigungswinkel(vlt. unnötig)
+
 ## Server (Downloadkonzept)
 
 ##### [REST API](http://de.wikipedia.org/wiki/Representational_State_Transfer) für den Client
