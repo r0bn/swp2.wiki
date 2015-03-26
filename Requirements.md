@@ -6,6 +6,15 @@
 * **Package**: Ein eigenständiger spielbarer Teil einer Story.
 * **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
 
+#### IDE
+
+* IDE muss für Windows und Linux vorhanden sein
+* Syntaxhilighting, Codeergänzung sowie Projektverwaltung soll vorhanden sein
+* IDE soll die Programmiersprache Java sowie Entwicklung für Android unterstützen
+* Entwicklungsumgebung soll kostenlos verfügbar sein
+* Webentwicklung soll unterstützt werden
+* Evtl. Android Studio, Eclipse, IntelliJ (Für Studenten kostenlos)
+
 ## Client (UI, Logik, Sensoren)
 ###UI
 ###Logik
