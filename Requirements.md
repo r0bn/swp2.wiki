@@ -115,6 +115,8 @@ Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
 * Die Abschnitte müssen eindeutig identifizierbar sein
 * Die Abschnitte müssen eine Status haben (z.B. offen, abgeschlossen, fehlgeschlagen, Alternative gewählt, in Bearbeitung)
 * Für einen Abschnitt muss festlegbar sein welcher Abschnitt/e vorher welchen Status erreicht haben muss.
+* Eventuell erspielte Gegenstände müssen in der Historie speicherbar sein.
+* Laufende Storys müssen gespeichert und wieder aufgenommen werden können.
 
 ###Beispiel-Story
 ##Szene A:
