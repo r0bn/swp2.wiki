@@ -96,3 +96,59 @@ Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
 * Die Abschnitte müssen eindeutig identifizierbar sein
 * Die Abschnitte müssen eine Status haben (z.B. offen, abgeschlossen, fehlgeschlagen, Alternative gewählt, in Bearbeitung)
 * Für einen Abschnitt muss festlegbar sein welcher Abschnitt/e vorher welchen Status erreicht haben muss.
+
+###Beispiel-Story
+##Szene A:
+Ort: Block Vier (48.780332, 9.172515)
+
+Trigger für Sequenz:	Ansicht des Blocks von vorne
+
+Mensch/Geist erscheint und erzählt:
+“Da bist du ja endlich! Lange habe ich auf diesen Zeitpunkt gewartet. Die Legende sagt alle 500 Jahre kommt ein Auserwählter zur Kneipentour und stellt unter Beweis, dass er reinen Herzens ist. Glaubst du, du bist dieser Aufgabe gewachsen?”
+
+Anwender antwortet über Buttons Ja/Nein
+
+JA:
+“So gehe zum Palast der Republik! Du wirst bereits erwartet!”
+
+NEIN:
+“Jetzt hab dich nicht so! Geh zum Palast der Republik und schau mal, was passiert…”
+
+##Szene B:
+Ort: Palast der Republik (48.779714, 9.174050)
+
+Trigger:  Eingang im Bild
+
+Student kommt raus und verschüttet sein Bier.
+“Du musst es sein! Hilf mir! Ich habe eben mein gesamtes Hab & Gut verloren! Und ich weiß nicht mal wo! Es war entweder im Kap Tormentoso oder im OneTableClub. Ich kann leider nicht selbst suchen, da ich ein neues Bier holen muss. Ich warte hier so lang!”
+
+
+##Szene C1:
+Ort: Kap Tormentoso (48.779782, 9.174015)
+
+Neben Eingang liegt Piratenzeug (Hut, Augenklappe,...). Eventuell “innere Stimme” die sagt, man soll wieder zum Palast der Republik.
+
+
+##Szene C2:
+Ort: OneTableClub (48.775659, 9.171824)
+Vor der Tür liegt ein ziemlich gebrauchter Rucksack. Eventuell “innere Stimme” die sagt, man soll wieder zum PdR
+
+##Szene D1:
+Ort: Palast der Republik (48.779714, 9.174050)
+
+PIRAT begrüßt dich:
+“ARRRRRRRRRRR! Du hast es gefunden und mir wieder gebracht! Dafür erzähle ich dir von meinem Schatz! Er ist begraben unter einem riesigen braunen Block! Finde ihn und die Prophezeiung wird sich erfüllen!”
+
+##Szene D2:
+Ort: Palast der Republik (48.779714, 9.174050)
+
+Student pöbelt dich an:
+“Seh ich aus, wie ein Obdachloser?? Das ist nicht mein Rucksack!! Und du sollst der Auserwählte sein!?! Pah! Jetzt kann dich nur noch eines retten. Finde die Beste Bar in Stuttgart! Kleiner Tipp: Er ist die Nummer 1!”
+
+
+##Szene E:
+Ort: Block Vier (48.780332, 9.172515)
+
+Geist:
+“Du hast die Prophezeiung erfüllt. Durch deine Nächstenliebe und Hilfsbereitschaft hast du bewiesen, dass du der Auserwählte bist. Du willst sicher wissen, was jetzt passiert. Ich erklär es dir: Du wurdest auserwählt ...
+... auserwählt die nächste Lokalrunde zu zahlen! Prost!”
