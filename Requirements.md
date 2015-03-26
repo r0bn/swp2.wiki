@@ -3,7 +3,7 @@
 #### Definition
 
 * **Story**: Eine vollständig spielbare Geschichte.
-* **Package**: Ein eigenständiger spielbarer Teil einer Story.
+* **Abschnitt**: Ein eigenständiger spielbarer Teil einer Story.
 * **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
 
 #### IDE
