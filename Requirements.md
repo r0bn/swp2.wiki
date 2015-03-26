@@ -26,6 +26,7 @@
 	- Store
 		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden, on Demand))
 	- InGame(hier ist man, wenn man spielt, hier wird das Kamerabild mit evtl. Fragen, Aufgaben... dargestellt)das Menü kann mit wischen nach rechts/per Button ingeblendet werden
+
 ###Logik
 * Content einlesen
   * Contentformat definieren
