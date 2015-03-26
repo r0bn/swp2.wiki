@@ -17,6 +17,15 @@
 
 ## Client (UI, Logik, Sensoren)
 ###UI
+- Es soll folgende Activities geben:
+	- Startbildschirm(zum einblenden von Logos und laden von Ressourcen)
+	- Storys spielen
+		- es werden Storys angezeigt mit Metadaten(z.B. Beschreibung, durchschnittliche bewertung, Dauer etc.), eine Story führt zum "Store", in dem neue Inhalte angezeigt werden
+		- installierte Storys können gespielt werden
+		- installierte Storys können gelöscht werden
+	- Store
+		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden, on Demand))
+	- InGame(hier ist man, wenn man spielt, hier wird das Kamerabild mit evtl. Fragen, Aufgaben... dargestellt)das Menü kann mit wischen nach rechts/per Button ingeblendet werden
 ###Logik
 * Content einlesen
   * Contentformat definieren
