@@ -112,6 +112,44 @@ Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
 
 ## Content Structure
 
+## Content Erstellung
+
+* Story enthält mehrere Abschnitte
+* POI (+ Target Image wählbar)
+* Augmentation wählbar
+  * Text
+  * Image
+  * Video
+
+**Optionen/Inputfields**
+
+**Text**
+* Labelname (unique & required)
+* Value (required)
+* Ziel
+* Textfarbe
+* Hintergrundfarbe
+* Position (required)
+
+**Image**
+* Imagename (unique & required)
+* Uploadfield (required) [Formate?]
+* Ziel
+* Größe [Fullscreen/Custom]
+* Position (required wenn !Fullscreen)
+
+**Video**
+* Videoname (unique & required)
+* Uploadfield (required) [Formate?]
+* Größe [Fullscreen/Custom]
+* Position (required wenn !Fullscreen)
+* Optionen: Autostart oder manuell
+
+**Bedinungen wählen**
+* Ort der vorher erreicht sein muss
+* Bilderkennung die vorher gemacht werden muss (Item)
+* Abschnitts(-ID) muss vorhanden sein
+
 ## Historie
 * Die Story muss in Abschnitte unterteilt sein
 * Die Abschnitte müssen eindeutig identifizierbar sein
