@@ -2,6 +2,11 @@
 
 [Requirements](Requirements)
 
+## Github GUI
+
+* Windows Github: https://windows.github.com/
+* Liste: http://git-scm.com/download/gui/linux
+
 ## Github einrichten
 * Erste Schritte: https://help.github.com/categories/bootcamp/
 * Github Account anlegen
