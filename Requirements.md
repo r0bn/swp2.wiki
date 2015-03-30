@@ -114,6 +114,7 @@ Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
 
 ## Content Erstellung
 
+* Buttons sollten erstellt werden
 * Story enthält mehrere Abschnitte
 * POI (+ Target Image wählbar)
 * Augmentation wählbar
@@ -122,6 +123,12 @@ Entwurf Datenstruktur (muss an Content Struktur angepasst werden)
   * Video
 
 **Optionen/Inputfields**
+
+**Buttons**
+* Button erstellen
+* Button plazieren?
+* Text einem Button zuordnen
+* Schriftart/größe?
 
 **Text**
 * Labelname (unique & required)
