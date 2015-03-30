@@ -10,7 +10,20 @@
 ## Github einrichten
 * Erste Schritte: https://help.github.com/categories/bootcamp/
 * Github Account anlegen
-* Github Account Name hier eintragen damit der als Collaborator freigeschaltet werden kann.
+
+## Git Lokal einrichten
+* E-Mail einstellen
+```
+git config --global user.email "your_github_email@example.com"
+```
+* E-Mail kontrollieren
+```
+git config --global user.email
+```
+* Repository klonen
+```
+git clone https://github.com/r0bn/swp2.git
+```
 
 ## Git Versionsverwaltung
 * Grundlagen: http://rogerdudler.github.io/git-guide/index.de.html
