@@ -25,8 +25,10 @@
 		- installierte Storys können gelöscht werden
 	- Store
 		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden(optional), on Demand (optional)))
-	- InGame(hier ist man, wenn man spielt, hier wird das Kamerabild mit evtl. Fragen, Aufgaben... dargestellt)das Menü kann mit wischen nach rechts/per Button eingeblendet werden
--Hinweise einblenden (in welche Richtung, Entfernung...)
+	- Wärend dem Abspielen des Contents: das Menü kann mit wischen nach rechts (optional) oder per Button eingeblendet werden
+-Hinweise können eingeblendet werden einblenden (in welche Richtung, Entfernung...)
+-es können Antwort- Buttons eingeblendet werden für die Beantwortung von Quizfragen
+ 
 
 
 ###Logik
