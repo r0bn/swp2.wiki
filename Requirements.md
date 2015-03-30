@@ -226,7 +226,7 @@ Geist:
 
 * Betriebssystem 
  * Android
- * Ab Version 4.2.2(ungefähr 2 Jahre alt)
+ * Ab Version 4.4(ungefähr 2 Jahre alt)
  * Optional ältere Versionen
 
 * Sensoren
