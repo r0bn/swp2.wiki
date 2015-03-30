@@ -20,11 +20,11 @@
 - Es soll folgende Activities geben:
 	- Startbildschirm(zum einblenden von Logos und laden von Ressourcen)
 	- Storys spielen
-		- es werden Storys angezeigt mit Metadaten(z.B. Beschreibung, durchschnittliche bewertung, Dauer etc.), eine Story führt zum "Store", in dem neue Inhalte angezeigt werden
+		- es werden Storys angezeigt mit Metadaten(z.B. Beschreibung, durchschnittliche bewertung (optional), Dauer etc.), eine Story führt zum "Store", in dem neue Inhalte angezeigt werden
 		- installierte Storys können gespielt werden
 		- installierte Storys können gelöscht werden
 	- Store
-		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden, on Demand))
+		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden(optional), on Demand (optional)))
 	- InGame(hier ist man, wenn man spielt, hier wird das Kamerabild mit evtl. Fragen, Aufgaben... dargestellt)das Menü kann mit wischen nach rechts/per Button eingeblendet werden
 -Hinweise einblenden (in welche Richtung, Entfernung...)
 
