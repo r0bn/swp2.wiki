@@ -5,6 +5,19 @@
 * **Story**: Eine vollständig spielbare Geschichte.
 * **Abschnitt**: Ein eigenständiger spielbarer Teil einer Story.
 * **Client**: Ein Gerät das in der Lage ist eine Story abzuspielen.
+* **Content oder Story**: Beschreibt einen Graph, der gerichtete Kanten hat.
+* **Weg**: Ein Weg des Graphen, der gerade gespielt wird.
+* **Player**: Player ist die App um ein Content einzulesen und ein Weg des Contents spielen zu können.
+* **Metadaten**:
+1. Story-Metadaten
+Größe, Inhalt
+2. Content-Metadaten
+Referenzen auf Videos und Bildern, Erreichbarkeit, Ob Punkte
+internetfähig
+* **Szene/Abschnitt**: Ist eine Ansammlung von Features, Anchors (Trigger), Visual Assets und eventuell mehrere Interaktionen.
+* **Historie**: Nach jeder abgeschlossenen Szene wird der Weg und die Interaktionen der Szene abgespeichert. Eine Szene gilt als abgeschlossen, sofern der Interaktionsbaum abgeschlossen ist.
+* **Position**: Eine Position ist als Kreis definiert, mit einem Längen- und Breitengrad.
+* **Richtung**: Blickfeld der Kamera
 
 #### IDE
 
