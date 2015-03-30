@@ -213,3 +213,42 @@ Ort: Block Vier (48.780332, 9.172515)
 Geist:
 “Du hast die Prophezeiung erfüllt. Durch deine Nächstenliebe und Hilfsbereitschaft hast du bewiesen, dass du der Auserwählte bist. Du willst sicher wissen, was jetzt passiert. Ich erklär es dir: Du wurdest auserwählt ...
 ... auserwählt die nächste Lokalrunde zu zahlen! Prost!”
+
+## Hardware und Infrastruktur
+###Tablet/Smartphone
+
+* Betriebssystem 
+ * Android
+ * Ab Version 4.2.2(ungefähr 2 Jahre alt)
+ * Optional ältere Versionen
+
+* Sensoren
+ * Kamera(Auflösung relevant?)
+ * GPS
+ * Beschleunigungsmesser(Erkennung hochkannt oder waagerecht)
+ * Kompass(Optional(?), aber quasi Standard)
+ * Gyroskop(Optional(?), aber quasi Standard)
+
+* Ausstattung
+ * Display 
+   * >= 4 Zoll
+    * Touchscreen
+ * Prozessor/Ram
+   * Sollte mit obiger Android Version nicht überfordert sein
+
+###Server
+
+* Front End
+ * Hosting der Website zum Erstellen der Stories
+ * Hosting einer Verwaltungssoftware(?)
+
+* Back End
+ * Speicherung der erstellten Stories
+ * Download der Stories über die App
+
+* REST-Unterstützung
+
+Da die endgültigen Dimensionen schwer vorherzusagen sind, würde ich einen skalierbaren Webhoster empfehlen. Zum Beispiel:
+* AWS(Amazon Web Services)
+* Microsoft Azure
+* Google Cloud Platform
