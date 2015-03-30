@@ -17,17 +17,23 @@
 
 ## Client (UI, Logik, Sensoren)
 ###UI
-- Es soll folgende Activities geben:
-	- Startbildschirm(zum einblenden von Logos und laden von Ressourcen)
-	- Storys spielen
-		- es werden Storys angezeigt mit Metadaten(z.B. Beschreibung, durchschnittliche bewertung (optional), Dauer etc.), eine Story führt zum "Store", in dem neue Inhalte angezeigt werden
-		- installierte Storys können gespielt werden
-		- installierte Storys können gelöscht werden
-	- Store
-		- neue Storys können runtergeladen werden(Die runterladoptionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden(optional), on Demand (optional)))
-	- Wärend dem Abspielen des Contents: das Menü kann mit wischen nach rechts (optional) oder per Button eingeblendet werden
--Hinweise können eingeblendet werden einblenden (in welche Richtung, Entfernung...)
--es können Antwort- Buttons eingeblendet werden für die Beantwortung von Quizfragen
+Es soll folgende Activities geben:
+ 
+**Startbildschirm**
+   * Zum einblenden von Logos und laden von Ressourcen
+ 
+**Storys spielen**
+   * Es werden Storys angezeigt mit Metadaten, ein Button führt zum "Store", in dem neue Inhalte angezeigt werden
+   * Installierte Storys können gespielt werden
+   * Installierte Storys können gelöscht werden
+ 
+**Store**
+   * Neue Storys können runtergeladen werden (optional: Die Runterlade- Optionen können hier eingestellt werden(Alles laden, nur kritische Inhalte laden, on Demand ))
+ 
+**Während dem Abspielen des Contents:** 
+   * Das Menü kann mit wischen nach rechts (optional) oder per Button eingeblendet werden.
+   * Hinweise können eingeblendet werden. (in welche Richtung, Entfernung...)
+   * Antwort- Buttons können eingeblendet werden für die Beantwortung von Quizfragen
  
 
 
