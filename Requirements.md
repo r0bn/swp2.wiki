@@ -204,7 +204,7 @@ NEIN:
 “Jetzt hab dich nicht so! Geh zum Palast der Republik und schau mal, was passiert…”
 
 ##Szene B:
-Ort: Palast der Republik (48.779714, 9.174050)
+Ort: Palast der Republik (48.780532, 9.177312)
 
 Trigger:  Eingang im Bild
 
@@ -213,23 +213,23 @@ Student kommt raus und verschüttet sein Bier.
 
 
 ##Szene C1:
-Ort: Kap Tormentoso (48.779782, 9.174015)
+Ort: Kap Tormentoso (48.774152, 9.176453)
 
 Neben Eingang liegt Piratenzeug (Hut, Augenklappe,...). Eventuell “innere Stimme” die sagt, man soll wieder zum Palast der Republik.
 
 
 ##Szene C2:
-Ort: OneTableClub (48.775659, 9.171824)
+Ort: OneTableClub (48.775572, 9.171799)
 Vor der Tür liegt ein ziemlich gebrauchter Rucksack. Eventuell “innere Stimme” die sagt, man soll wieder zum PdR
 
 ##Szene D1:
-Ort: Palast der Republik (48.779714, 9.174050)
+Ort: Palast der Republik (48.780532, 9.177312)
 
 PIRAT begrüßt dich:
 “ARRRRRRRRRRR! Du hast es gefunden und mir wieder gebracht! Dafür erzähle ich dir von meinem Schatz! Er ist begraben unter einem riesigen braunen Block! Finde ihn und die Prophezeiung wird sich erfüllen!”
 
 ##Szene D2:
-Ort: Palast der Republik (48.779714, 9.174050)
+Ort: Palast der Republik (48.780532, 9.177312)
 
 Student pöbelt dich an:
 “Seh ich aus, wie ein Obdachloser?? Das ist nicht mein Rucksack!! Und du sollst der Auserwählte sein!?! Pah! Jetzt kann dich nur noch eines retten. Finde die Beste Bar in Stuttgart! Kleiner Tipp: Er ist die Nummer 1!”
